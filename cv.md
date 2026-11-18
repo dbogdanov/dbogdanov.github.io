@@ -91,10 +91,10 @@ Open datasets I am involved in:
 
 ### Conference proceedings (peer-reviewed)
 2026
-- Alonso-Jiménez, P., Lizarraga-Seijas, X., Serra, X., Bogdanov, D. (2026). [AllMusicCaps: Album reviews as complementary supervision for music CLAP](https://arxiv.org/abs/2608.25244). International Society for Music Information Retrieval Conference (ISMIR 2026) (Accepted).
-- Kanatas, A.N., Kong, Y., Alonso-Jiménez, P., Serra, X., Bogdanov, D. (2026) [What makes a good layer? Assessing the layer-wise intrinsic properties of music foundation models](https://arxiv.org/abs/2608.14819). International Society for Music Information Retrieval Conference (ISMIR 2026) (Accepted).
-- Araz, R.O., Serrà, J.,  Mitsufuji, Y., Serra, X., Bogdanov, D. (2026). [Unified music identification for tracks and versions](https://arxiv.org/abs/2608.19919). International Society for Music Information Retrieval Conference (ISMIR 2026) (Accepted).
-- Hachmeier, S., Araz, R.O., Bogdanov, D., Jäschke, R., Serra, X. (2026). [Towards robust version identification in the wild: A dataset, benchmark, and fine-tuning study](https://arxiv.org/abs/2608.04543). International Society for Music Information Retrieval Conference (ISMIR 2026) (Accepted).
+- Alonso-Jiménez, P., Lizarraga-Seijas, X., Serra, X., Bogdanov, D. (2026). [AllMusicCaps: Album reviews as complementary supervision for music CLAP](https://arxiv.org/abs/2608.25244). International Society for Music Information Retrieval Conference (ISMIR 2026).
+- Kanatas, A.N., Kong, Y., Alonso-Jiménez, P., Serra, X., Bogdanov, D. (2026) [What makes a good layer? Assessing the layer-wise intrinsic properties of music foundation models](https://arxiv.org/abs/2608.14819). International Society for Music Information Retrieval Conference (ISMIR 2026)
+- Araz, R.O., Serrà, J.,  Mitsufuji, Y., Serra, X., Bogdanov, D. (2026). [Unified music identification for tracks and versions](https://arxiv.org/abs/2608.19919). International Society for Music Information Retrieval Conference (ISMIR 2026).
+- Hachmeier, S., Araz, R.O., Bogdanov, D., Jäschke, R., Serra, X. (2026). [Towards robust version identification in the wild: A dataset, benchmark, and fine-tuning study](https://arxiv.org/abs/2608.04543). International Society for Music Information Retrieval Conference (ISMIR 2026).
 - Ramoneda, P., Alonso-Jiménez, P., Oramas, S., Serra, X., Bogdanov, D. (2026). [Benchmarking music autotagging with MGPHot expert annotations vs. generic tag datasets](https://arxiv.org/abs/2509.06936). IEEE International Conference on Acoustics, Speech, and Signal Processing (ICASSP 2026).
 - Weck, B., Puentes, P., Poltronieri, A., Prabhu, S., Bogdanov, D. (2026). [HumMusQA: A human-written music understanding QA benchmark dataset](https://arxiv.org/abs/2603.27877). Workshop on NLP for Music and Audio (NLP4MusA 2026).
 
@@ -186,7 +186,7 @@ Open datasets I am involved in:
 - Schedl, M., Knees, P., McFee, B., Bogdanov, D., & Kaminskas M. (2015).  [Music recommender systems. Recommender Systems Handbook (2nd edition)](https://link.springer.com/chapter/10.1007/978-1-4899-7637-6_13). Springer.
 
 ### Other publications
-- Bahuguna, A., Alonso-Jiménez, P., Lizarraga-Seijas, X., & Bogdanov, D. (2026). Small supervised embeddings beat zero-shot foundation models on music classification tasks in Essentia. International Society for Music Information Retrieval Conference (ISMIR 2026). Late Breaking Demo (Accepted).
+- Bahuguna, A., Alonso-Jiménez, P., Lizarraga-Seijas, X., & Bogdanov, D. (2026). Small supervised embeddings beat zero-shot foundation models on music classification tasks in Essentia. International Society for Music Information Retrieval Conference (ISMIR 2026). Late Breaking Demo.
 - Araz, R.O., Serrà, J., Serra, X., Mitsufuji, Y., & Bogdanov, D. (2024). [Discogs-VINet-MIREX](https://futuremirex.com/portal/wp-content/uploads/2024/11/R_Oguz_Araz-MIREX2024.pdf). Music Information Retrieval Evaluation eXchange (MIREX 2024).
 - Correya, A., Bogdanov, D., Alonso-Jiménez, P., & Serra X. (2022). [Essentia API: a web API for music audio analysis](https://ismir2022program.ismir.net/lbd_401.html). International Society for Music Information Retrieval Conference (ISMIR 2022). Late Breaking Demo.
 - Manco, I., Weck, B., Tovstogan, P., Won, M., & Bogdanov, D. (2022). [Song Describer: a platform for collecting textual descriptions of music recordings](https://ismir2022program.ismir.net/lbd_405.html). International Society for Music Information Retrieval Conference (ISMIR 2022). Late Breaking Demo.
