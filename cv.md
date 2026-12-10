@@ -214,6 +214,7 @@ audio features and metadata](https://hdl.handle.net/10803/123776). Universitat P
 
 
 ## Invited talks and events
+- Music audio representation learning: methods, evaluation and applications. [Jornadas de la Cátedra en IA y Música](https://www.upf.edu/web/mtg/jornadas-catedra-ia-musica). 2026-12-10.
 - [Barcelona MIR Day 2026](https://www.upf.edu/web/mtg/barcelona-mir-day-2026) Panel discussion. 2026-11-13.
 - Essentia. [Sónar+D 2024 Project Area](https://web.archive.org/web/20240613090636/https://sonar.es/en/activity/project-area-viernes). 2024-06-13--2024-06-15.
 - Music audio representation learning research at MTG. [Deep Learning Barcelona Symposium 2023 (DLBCN 2023)](https://sites.google.com/view/dlbcn2023). 2023-12-21.
