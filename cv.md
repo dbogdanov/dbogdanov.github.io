@@ -97,6 +97,7 @@ Open datasets I am involved in:
 - Hachmeier, S., Araz, R.O., Bogdanov, D., Jäschke, R., Serra, X. (2026). [Towards robust version identification in the wild: A dataset, benchmark, and fine-tuning study](https://arxiv.org/abs/2608.04543). International Society for Music Information Retrieval Conference (ISMIR 2026).
 - Ramoneda, P., Alonso-Jiménez, P., Oramas, S., Serra, X., Bogdanov, D. (2026). [Benchmarking music autotagging with MGPHot expert annotations vs. generic tag datasets](https://arxiv.org/abs/2509.06936). IEEE International Conference on Acoustics, Speech, and Signal Processing (ICASSP 2026).
 - Weck, B., Puentes, P., Poltronieri, A., Prabhu, S., Bogdanov, D. (2026). [HumMusQA: A human-written music understanding QA benchmark dataset](https://arxiv.org/abs/2603.27877). Workshop on NLP for Music and Audio (NLP4MusA 2026).
+- Anastasopoulou, P., Bogdanov, D., Wyse, L., Font, F. (2026). [Description and discussion on DCASE 2026 Task 1: Heterogeneous Audio Classification](https://dcase.community/documents/workshop2026/proceedings/DCASE2026Workshop_Anastasopoulou_10.pdf). Workshop on Detection and Classification of Acoustic Scenes and Events (DCASE 2026).
 
 2025
 - Alonso-Jiménez, P., Ramoneda, P., Araz, R.O., Poltronieri, A., & Bogdanov, D. (2025). [OMAR-RQ: Open Music Audio Representation Model Trained with Multi-Feature Masked Token Prediction](https://arxiv.org/abs/2507.03482). ACM International Conference on Multimedia (ACM Multimedia 2025).
